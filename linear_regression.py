@@ -8,10 +8,9 @@ import numpy as np
 
 # Diameter of pizza
 X = np.array([8,10,12])
-# X = np.array([2104, 1416, 1534, 852])
+
 # Prices of these pizzas
 Y = np.array([10,13,16])
-# Y = np.array([400_000,232_000,315_000,178_000])
 
 # Formula of linear Regression : (Y = mx + b)
 
